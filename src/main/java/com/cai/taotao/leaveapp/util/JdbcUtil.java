@@ -1,4 +1,4 @@
-package edu.hbmy.taotao.util;
+package com.cai.taotao.leaveapp.util;
 
 import java.io.IOException;
 import java.io.InputStream;
@@ -36,16 +36,32 @@ public class JdbcUtil {
 		//将文件中的数据加载到properties中
 		try {
 			properties.load(iStream);
-			driver   = properties.getProperty("driver");
-			url      = properties.getProperty("url");
-			username = properties.getProperty("username");
-			password = properties.getProperty("password");
+			// 优先级：JVM 系统属性(-D) > 环境变量 > jdbc.properties，便于不同环境部署
+			driver   = resolve("DB_DRIVER",   "jdbc.driver",   properties.getProperty("driver"));
+			url      = resolve("DB_URL",      "jdbc.url",      properties.getProperty("url"));
+			username = resolve("DB_USERNAME", "jdbc.username", properties.getProperty("username"));
+			password = resolve("DB_PASSWORD", "jdbc.password", properties.getProperty("password"));
 		} catch (IOException e) {
 			// TODO Auto-generated catch block
 			e.printStackTrace();
 			return false;
 		}
 		return true;
+	}
+
+	/**
+	 * 按 环境变量 -> JVM 系统属性 -> 配置文件默认值 的顺序解析配置。
+	 */
+	private static String resolve(String envName, String propName, String defaultValue) {
+		String env = System.getenv(envName);
+		if (env != null && env.trim().length() > 0) {
+			return env.trim();
+		}
+		String sys = System.getProperty(propName);
+		if (sys != null && sys.trim().length() > 0) {
+			return sys.trim();
+		}
+		return defaultValue;
 	}
 	
 	//获取链接

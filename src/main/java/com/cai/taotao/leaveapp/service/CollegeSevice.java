@@ -1,12 +1,12 @@
-package edu.hbmy.taotao.service;
+package com.cai.taotao.leaveapp.service;
 
 import java.sql.SQLException;
 import java.util.List;
 
 import javax.servlet.http.HttpServletRequest;
 
-import edu.hbmy.taotao.dao.CollegeDao;
-import edu.hbmy.taotao.domain.College;
+import com.cai.taotao.leaveapp.dao.CollegeDao;
+import com.cai.taotao.leaveapp.domain.College;
 
 public class CollegeSevice {
 	private static CollegeSevice instance;

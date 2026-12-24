@@ -1,4 +1,4 @@
-package edu.hbmy.taotao.dao;
+package com.cai.taotao.leaveapp.dao;
 
 import java.sql.Connection;
 import java.sql.PreparedStatement;
@@ -7,12 +7,12 @@ import java.sql.SQLException;
 import java.util.ArrayList;
 import java.util.List;
 
-import edu.hbmy.taotao.domain.LeaveApplicationStatus;
-import edu.hbmy.taotao.domain.LeaveApplicationType;
-import edu.hbmy.taotao.domain.MenuType;
-import edu.hbmy.taotao.domain.RoleType;
-import edu.hbmy.taotao.domain.SexType;
-import edu.hbmy.taotao.util.JdbcUtil;
+import com.cai.taotao.leaveapp.domain.LeaveApplicationStatus;
+import com.cai.taotao.leaveapp.domain.LeaveApplicationType;
+import com.cai.taotao.leaveapp.domain.MenuType;
+import com.cai.taotao.leaveapp.domain.RoleType;
+import com.cai.taotao.leaveapp.domain.SexType;
+import com.cai.taotao.leaveapp.util.JdbcUtil;
 
 public class InitParamDao {
 	private static InitParamDao instance;

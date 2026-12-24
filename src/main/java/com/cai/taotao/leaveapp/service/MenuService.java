@@ -1,10 +1,10 @@
-package edu.hbmy.taotao.service;
+package com.cai.taotao.leaveapp.service;
 
 import java.sql.SQLException;
 import java.util.List;
 
-import edu.hbmy.taotao.dao.MenuDao;
-import edu.hbmy.taotao.domain.Menu;
+import com.cai.taotao.leaveapp.dao.MenuDao;
+import com.cai.taotao.leaveapp.domain.Menu;
 
 public class MenuService {
 	

@@ -1,4 +1,4 @@
-package edu.hbmy.taotao.domain;
+package com.cai.taotao.leaveapp.domain;
 
 public class AjaxResult {
 	public static final int SUCCESS = 200;

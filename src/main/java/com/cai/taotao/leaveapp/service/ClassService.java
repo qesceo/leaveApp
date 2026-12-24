@@ -1,14 +1,13 @@
-package edu.hbmy.taotao.service;
+package com.cai.taotao.leaveapp.service;
 
 import java.sql.SQLException;
 import java.util.List;
 
-import com.sun.org.apache.regexp.internal.recompile;
 
-import edu.hbmy.taotao.dao.ClassDao;
-import edu.hbmy.taotao.domain.Clazz;
-import edu.hbmy.taotao.domain.Grade;
-import edu.hbmy.taotao.page.Page;
+import com.cai.taotao.leaveapp.dao.ClassDao;
+import com.cai.taotao.leaveapp.domain.Clazz;
+import com.cai.taotao.leaveapp.domain.Grade;
+import com.cai.taotao.leaveapp.page.Page;
 
 public class ClassService {
 	private static ClassService instance;

@@ -1,4 +1,4 @@
-package edu.hbmy.taotao.domain;
+package com.cai.taotao.leaveapp.domain;
 
 import java.text.ParseException;
 import java.util.Date;
@@ -7,7 +7,7 @@ import javax.servlet.http.HttpServletRequest;
 
 import com.sun.org.apache.bcel.internal.generic.IF_ACMPEQ;
 
-import edu.hbmy.taotao.util.DateUtil;
+import com.cai.taotao.leaveapp.util.DateUtil;
 
 public class LeaveApplication {
 	public static final int STATUS_DAI_SHEN_PI = 1;//待审批

@@ -1,4 +1,4 @@
-package edu.hbmy.taotao.servlet;
+package com.cai.taotao.leaveapp.servlet;
 
 import java.io.IOException;
 import java.sql.SQLException;
@@ -14,23 +14,22 @@ import javax.servlet.http.HttpServletResponse;
 import javax.servlet.http.HttpSession;
 import javax.swing.text.html.HTML;
 
-import org.eclipse.jdt.internal.compiler.env.IGenericField;
 
 import com.google.gson.Gson;
 import com.sun.org.apache.bcel.internal.generic.GOTO;
 
-import edu.hbmy.taotao.domain.AjaxResult;
-import edu.hbmy.taotao.domain.Clazz;
-import edu.hbmy.taotao.domain.College;
-import edu.hbmy.taotao.domain.Grade;
-import edu.hbmy.taotao.domain.Student;
-import edu.hbmy.taotao.domain.StudentQueryCondition;
-import edu.hbmy.taotao.page.Page;
-import edu.hbmy.taotao.service.ClassService;
-import edu.hbmy.taotao.service.CollegeSevice;
-import edu.hbmy.taotao.service.StudentService;
-import edu.hbmy.taotao.session.QingjiaSesssion;
-import edu.hbmy.taotao.util.MessageUtil;
+import com.cai.taotao.leaveapp.domain.AjaxResult;
+import com.cai.taotao.leaveapp.domain.Clazz;
+import com.cai.taotao.leaveapp.domain.College;
+import com.cai.taotao.leaveapp.domain.Grade;
+import com.cai.taotao.leaveapp.domain.Student;
+import com.cai.taotao.leaveapp.domain.StudentQueryCondition;
+import com.cai.taotao.leaveapp.page.Page;
+import com.cai.taotao.leaveapp.service.ClassService;
+import com.cai.taotao.leaveapp.service.CollegeSevice;
+import com.cai.taotao.leaveapp.service.StudentService;
+import com.cai.taotao.leaveapp.session.QingjiaSesssion;
+import com.cai.taotao.leaveapp.util.MessageUtil;
 
 /**
  * Servlet implementation class StudentServlet

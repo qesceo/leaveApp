@@ -1,4 +1,4 @@
-package edu.hbmy.taotao.domain;
+package com.cai.taotao.leaveapp.domain;
 
 import java.util.List;
 import java.util.Set;

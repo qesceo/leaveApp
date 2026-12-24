@@ -1,4 +1,4 @@
-package edu.hbmy.taotao.servlet;
+package com.cai.taotao.leaveapp.servlet;
 
 import java.io.IOException;
 import java.sql.SQLException;
@@ -14,17 +14,17 @@ import javax.servlet.http.HttpServletRequest;
 import javax.servlet.http.HttpServletResponse;
 import javax.servlet.http.HttpSession;
 
-import edu.hbmy.taotao.domain.LeaveApplication;
-import edu.hbmy.taotao.domain.LeaveApplicationShenPi;
-import edu.hbmy.taotao.domain.LeaveApplicationShenPiView;
-import edu.hbmy.taotao.domain.LeaveApplicationView;
-import edu.hbmy.taotao.domain.Student;
-import edu.hbmy.taotao.domain.Teacher;
-import edu.hbmy.taotao.page.Page;
-import edu.hbmy.taotao.service.LeaveApplicationService;
-import edu.hbmy.taotao.session.QingjiaSesssion;
-import edu.hbmy.taotao.util.DateUtil;
-import edu.hbmy.taotao.util.MessageUtil;
+import com.cai.taotao.leaveapp.domain.LeaveApplication;
+import com.cai.taotao.leaveapp.domain.LeaveApplicationShenPi;
+import com.cai.taotao.leaveapp.domain.LeaveApplicationShenPiView;
+import com.cai.taotao.leaveapp.domain.LeaveApplicationView;
+import com.cai.taotao.leaveapp.domain.Student;
+import com.cai.taotao.leaveapp.domain.Teacher;
+import com.cai.taotao.leaveapp.page.Page;
+import com.cai.taotao.leaveapp.service.LeaveApplicationService;
+import com.cai.taotao.leaveapp.session.QingjiaSesssion;
+import com.cai.taotao.leaveapp.util.DateUtil;
+import com.cai.taotao.leaveapp.util.MessageUtil;
 
 /**
  * Servlet implementation class LeaveApplicationServlet

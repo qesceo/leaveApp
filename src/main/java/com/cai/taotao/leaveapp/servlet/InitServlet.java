@@ -1,4 +1,4 @@
-package edu.hbmy.taotao.servlet;
+package com.cai.taotao.leaveapp.servlet;
 
 import java.io.IOException;
 import java.sql.SQLException;
@@ -11,8 +11,8 @@ import javax.servlet.ServletException;
 import javax.servlet.ServletRequest;
 import javax.servlet.ServletResponse;
 
-import edu.hbmy.taotao.domain.LeaveApplicationStatus;
-import edu.hbmy.taotao.service.InitParamService;
+import com.cai.taotao.leaveapp.domain.LeaveApplicationStatus;
+import com.cai.taotao.leaveapp.service.InitParamService;
 
 public class InitServlet implements Servlet {
 

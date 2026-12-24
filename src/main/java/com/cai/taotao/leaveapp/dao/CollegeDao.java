@@ -1,4 +1,4 @@
-package edu.hbmy.taotao.dao;
+package com.cai.taotao.leaveapp.dao;
 
 import java.sql.Connection;
 import java.sql.PreparedStatement;
@@ -10,9 +10,9 @@ import java.util.List;
 import javax.servlet.http.HttpServletRequest;
 import javax.servlet.http.HttpSession;
 
-import edu.hbmy.taotao.domain.College;
-import edu.hbmy.taotao.session.QingjiaSesssion;
-import edu.hbmy.taotao.util.JdbcUtil;
+import com.cai.taotao.leaveapp.domain.College;
+import com.cai.taotao.leaveapp.session.QingjiaSesssion;
+import com.cai.taotao.leaveapp.util.JdbcUtil;
 
 public class CollegeDao {
 	private static CollegeDao instance;

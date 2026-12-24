@@ -1,4 +1,4 @@
-package edu.hbmy.taotao.dao;
+package com.cai.taotao.leaveapp.dao;
 
 import java.sql.Connection;
 import java.sql.PreparedStatement;
@@ -9,8 +9,8 @@ import java.util.HashSet;
 import java.util.List;
 import java.util.Set;
 
-import edu.hbmy.taotao.domain.Role;
-import edu.hbmy.taotao.util.JdbcUtil;
+import com.cai.taotao.leaveapp.domain.Role;
+import com.cai.taotao.leaveapp.util.JdbcUtil;
 
 public class PermissionDao {
 	public static final int STUDENT_ROLE = 1;

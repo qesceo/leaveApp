@@ -1,11 +1,11 @@
-package edu.hbmy.taotao.service;
+package com.cai.taotao.leaveapp.service;
 
 import java.sql.SQLException;
 import java.util.List;
 
-import edu.hbmy.taotao.dao.TeacherDao;
-import edu.hbmy.taotao.domain.Teacher;
-import edu.hbmy.taotao.page.Page;
+import com.cai.taotao.leaveapp.dao.TeacherDao;
+import com.cai.taotao.leaveapp.domain.Teacher;
+import com.cai.taotao.leaveapp.page.Page;
 
 public class TeacherService {
 	private TeacherService(){};

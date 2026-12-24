@@ -1,4 +1,4 @@
-package edu.hbmy.taotao.page;
+package com.cai.taotao.leaveapp.page;
 
 public class Page {
 	public static final int PAGE_SIZE = 2;

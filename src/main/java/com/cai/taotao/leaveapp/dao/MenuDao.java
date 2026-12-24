@@ -1,4 +1,4 @@
-package edu.hbmy.taotao.dao;
+package com.cai.taotao.leaveapp.dao;
 
 import java.sql.Connection;
 import java.sql.PreparedStatement;
@@ -7,8 +7,8 @@ import java.sql.SQLException;
 import java.util.ArrayList;
 import java.util.List;
 
-import edu.hbmy.taotao.domain.Menu;
-import edu.hbmy.taotao.util.JdbcUtil;
+import com.cai.taotao.leaveapp.domain.Menu;
+import com.cai.taotao.leaveapp.util.JdbcUtil;
 
 public class MenuDao {
 	public static final int MODULE_MENU_PARENT = 0;

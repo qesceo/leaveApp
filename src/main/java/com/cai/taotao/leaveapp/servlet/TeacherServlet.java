@@ -1,4 +1,4 @@
-package edu.hbmy.taotao.servlet;
+package com.cai.taotao.leaveapp.servlet;
 
 import java.io.IOException;
 import java.sql.SQLException;
@@ -11,19 +11,19 @@ import javax.servlet.http.HttpServletRequest;
 import javax.servlet.http.HttpServletResponse;
 import javax.servlet.http.HttpSession;
 
-import edu.hbmy.taotao.domain.Clazz;
-import edu.hbmy.taotao.domain.College;
-import edu.hbmy.taotao.domain.Grade;
-import edu.hbmy.taotao.domain.Role;
-import edu.hbmy.taotao.domain.Student;
-import edu.hbmy.taotao.domain.Teacher;
-import edu.hbmy.taotao.page.Page;
-import edu.hbmy.taotao.service.ClassService;
-import edu.hbmy.taotao.service.CollegeSevice;
-import edu.hbmy.taotao.service.RoleService;
-import edu.hbmy.taotao.service.TeacherService;
-import edu.hbmy.taotao.session.QingjiaSesssion;
-import edu.hbmy.taotao.util.MessageUtil;
+import com.cai.taotao.leaveapp.domain.Clazz;
+import com.cai.taotao.leaveapp.domain.College;
+import com.cai.taotao.leaveapp.domain.Grade;
+import com.cai.taotao.leaveapp.domain.Role;
+import com.cai.taotao.leaveapp.domain.Student;
+import com.cai.taotao.leaveapp.domain.Teacher;
+import com.cai.taotao.leaveapp.page.Page;
+import com.cai.taotao.leaveapp.service.ClassService;
+import com.cai.taotao.leaveapp.service.CollegeSevice;
+import com.cai.taotao.leaveapp.service.RoleService;
+import com.cai.taotao.leaveapp.service.TeacherService;
+import com.cai.taotao.leaveapp.session.QingjiaSesssion;
+import com.cai.taotao.leaveapp.util.MessageUtil;
 
 /**
  * Servlet implementation class TeacherServlet

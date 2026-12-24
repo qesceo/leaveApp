@@ -1,10 +1,9 @@
-package edu.hbmy.taotao.util;
+package com.cai.taotao.leaveapp.util;
 
 import java.text.ParseException;
 import java.text.SimpleDateFormat;
 import java.util.Date;
 
-import com.sun.org.apache.regexp.internal.recompile;
 
 public class DateUtil {
 	private static SimpleDateFormat format;

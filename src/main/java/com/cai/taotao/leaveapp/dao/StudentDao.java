@@ -1,4 +1,4 @@
-package edu.hbmy.taotao.dao;
+package com.cai.taotao.leaveapp.dao;
 
 import java.sql.Connection;
 import java.sql.PreparedStatement;
@@ -10,12 +10,12 @@ import java.util.List;
 import com.sun.jndi.toolkit.ctx.StringHeadTail;
 import com.sun.org.apache.bcel.internal.generic.IF_ACMPEQ;
 
-import edu.hbmy.taotao.domain.Clazz;
-import edu.hbmy.taotao.domain.Student;
-import edu.hbmy.taotao.domain.StudentQueryCondition;
-import edu.hbmy.taotao.page.Page;
-import edu.hbmy.taotao.session.QingjiaSesssion;
-import edu.hbmy.taotao.util.JdbcUtil;
+import com.cai.taotao.leaveapp.domain.Clazz;
+import com.cai.taotao.leaveapp.domain.Student;
+import com.cai.taotao.leaveapp.domain.StudentQueryCondition;
+import com.cai.taotao.leaveapp.page.Page;
+import com.cai.taotao.leaveapp.session.QingjiaSesssion;
+import com.cai.taotao.leaveapp.util.JdbcUtil;
 
 public class StudentDao {
 	private static StudentDao instance;

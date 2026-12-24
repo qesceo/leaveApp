@@ -1,4 +1,4 @@
-package edu.hbmy.taotao.domain;
+package com.cai.taotao.leaveapp.domain;
 
 public class LeaveApplicationStatus {
 	private int id;

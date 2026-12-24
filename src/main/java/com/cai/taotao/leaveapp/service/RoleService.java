@@ -1,12 +1,11 @@
-package edu.hbmy.taotao.service;
+package com.cai.taotao.leaveapp.service;
 
 import java.sql.SQLException;
 import java.util.List;
 
-import com.sun.org.apache.regexp.internal.recompile;
 
-import edu.hbmy.taotao.dao.RoleDao;
-import edu.hbmy.taotao.domain.Role;
+import com.cai.taotao.leaveapp.dao.RoleDao;
+import com.cai.taotao.leaveapp.domain.Role;
 
 public class RoleService {
 	private static RoleService instance;

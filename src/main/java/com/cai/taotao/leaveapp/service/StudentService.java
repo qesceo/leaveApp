@@ -1,12 +1,12 @@
-package edu.hbmy.taotao.service;
+package com.cai.taotao.leaveapp.service;
 import java.sql.SQLException;
 import java.util.List;
 
-import edu.hbmy.taotao.dao.StudentDao;
-import edu.hbmy.taotao.domain.Student;
-import edu.hbmy.taotao.domain.StudentQueryCondition;
-import edu.hbmy.taotao.page.Page;
-import edu.hbmy.taotao.session.QingjiaSesssion;
+import com.cai.taotao.leaveapp.dao.StudentDao;
+import com.cai.taotao.leaveapp.domain.Student;
+import com.cai.taotao.leaveapp.domain.StudentQueryCondition;
+import com.cai.taotao.leaveapp.page.Page;
+import com.cai.taotao.leaveapp.session.QingjiaSesssion;
 
 public class StudentService {
 	private static StudentService instance;

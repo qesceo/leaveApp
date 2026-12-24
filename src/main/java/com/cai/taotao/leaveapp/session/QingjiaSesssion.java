@@ -1,13 +1,13 @@
-package edu.hbmy.taotao.session;
+package com.cai.taotao.leaveapp.session;
 
 import java.util.List;
 import java.util.Set;
 
-import edu.hbmy.taotao.domain.Clazz;
-import edu.hbmy.taotao.domain.Grade;
-import edu.hbmy.taotao.domain.Role;
-import edu.hbmy.taotao.domain.Student;
-import edu.hbmy.taotao.domain.Teacher;
+import com.cai.taotao.leaveapp.domain.Clazz;
+import com.cai.taotao.leaveapp.domain.Grade;
+import com.cai.taotao.leaveapp.domain.Role;
+import com.cai.taotao.leaveapp.domain.Student;
+import com.cai.taotao.leaveapp.domain.Teacher;
 
 public class QingjiaSesssion {
 	public static int USER_TYPE_TEACHER = 1;

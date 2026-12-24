@@ -1,4 +1,4 @@
-package edu.hbmy.taotao.dao;
+package com.cai.taotao.leaveapp.dao;
 
 import java.sql.Connection;
 import java.sql.PreparedStatement;
@@ -7,12 +7,10 @@ import java.sql.SQLException;
 import java.util.ArrayList;
 import java.util.List;
 
-import com.sun.org.apache.regexp.internal.RE;
-import com.sun.org.apache.regexp.internal.recompile;
 
-import edu.hbmy.taotao.domain.Role;
-import edu.hbmy.taotao.service.PermissionService;
-import edu.hbmy.taotao.util.JdbcUtil;
+import com.cai.taotao.leaveapp.domain.Role;
+import com.cai.taotao.leaveapp.service.PermissionService;
+import com.cai.taotao.leaveapp.util.JdbcUtil;
 
 public class RoleDao {
 	private static RoleDao instance;

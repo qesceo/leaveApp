@@ -1,4 +1,4 @@
-package edu.hbmy.taotao.dao;
+package com.cai.taotao.leaveapp.dao;
 
 import java.sql.Connection;
 import java.sql.PreparedStatement;
@@ -9,11 +9,11 @@ import java.util.List;
 
 import com.sun.org.apache.bcel.internal.generic.NEW;
 
-import edu.hbmy.taotao.domain.Clazz;
-import edu.hbmy.taotao.domain.Grade;
-import edu.hbmy.taotao.domain.Role;
-import edu.hbmy.taotao.page.Page;
-import edu.hbmy.taotao.util.JdbcUtil;
+import com.cai.taotao.leaveapp.domain.Clazz;
+import com.cai.taotao.leaveapp.domain.Grade;
+import com.cai.taotao.leaveapp.domain.Role;
+import com.cai.taotao.leaveapp.page.Page;
+import com.cai.taotao.leaveapp.util.JdbcUtil;
 
 public class ClassDao {
 	private static ClassDao instance;

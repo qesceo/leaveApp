@@ -1,4 +1,4 @@
-package edu.hbmy.taotao.servlet;
+package com.cai.taotao.leaveapp.servlet;
 
 import java.io.IOException;
 import java.sql.SQLException;
@@ -12,8 +12,8 @@ import javax.servlet.http.HttpServlet;
 import javax.servlet.http.HttpServletRequest;
 import javax.servlet.http.HttpServletResponse;
 
-import edu.hbmy.taotao.domain.College;
-import edu.hbmy.taotao.service.CollegeSevice;
+import com.cai.taotao.leaveapp.domain.College;
+import com.cai.taotao.leaveapp.service.CollegeSevice;
 
 /**
  * Servlet implementation class CollegeServlet

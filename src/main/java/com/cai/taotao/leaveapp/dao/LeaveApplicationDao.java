@@ -1,4 +1,4 @@
-package edu.hbmy.taotao.dao;
+package com.cai.taotao.leaveapp.dao;
 
 import java.sql.Connection;
 import java.sql.Date;
@@ -8,14 +8,14 @@ import java.sql.SQLException;
 import java.util.ArrayList;
 import java.util.List;
 
-import edu.hbmy.taotao.domain.LeaveApplication;
-import edu.hbmy.taotao.domain.LeaveApplicationShenPi;
-import edu.hbmy.taotao.domain.LeaveApplicationShenPiView;
-import edu.hbmy.taotao.domain.LeaveApplicationView;
-import edu.hbmy.taotao.domain.LeaveApplication;
-import edu.hbmy.taotao.page.Page;
-import edu.hbmy.taotao.util.DateUtil;
-import edu.hbmy.taotao.util.JdbcUtil;
+import com.cai.taotao.leaveapp.domain.LeaveApplication;
+import com.cai.taotao.leaveapp.domain.LeaveApplicationShenPi;
+import com.cai.taotao.leaveapp.domain.LeaveApplicationShenPiView;
+import com.cai.taotao.leaveapp.domain.LeaveApplicationView;
+import com.cai.taotao.leaveapp.domain.LeaveApplication;
+import com.cai.taotao.leaveapp.page.Page;
+import com.cai.taotao.leaveapp.util.DateUtil;
+import com.cai.taotao.leaveapp.util.JdbcUtil;
 
 public class LeaveApplicationDao {
 	private static LeaveApplicationDao instance;

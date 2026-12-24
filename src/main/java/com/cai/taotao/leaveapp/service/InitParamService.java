@@ -1,14 +1,14 @@
-package edu.hbmy.taotao.service;
+package com.cai.taotao.leaveapp.service;
 
 import java.sql.SQLException;
 import java.util.List;
 
-import edu.hbmy.taotao.dao.InitParamDao;
-import edu.hbmy.taotao.domain.LeaveApplicationStatus;
-import edu.hbmy.taotao.domain.LeaveApplicationType;
-import edu.hbmy.taotao.domain.SexType;
-import edu.hbmy.taotao.domain.MenuType;
-import edu.hbmy.taotao.domain.RoleType;
+import com.cai.taotao.leaveapp.dao.InitParamDao;
+import com.cai.taotao.leaveapp.domain.LeaveApplicationStatus;
+import com.cai.taotao.leaveapp.domain.LeaveApplicationType;
+import com.cai.taotao.leaveapp.domain.SexType;
+import com.cai.taotao.leaveapp.domain.MenuType;
+import com.cai.taotao.leaveapp.domain.RoleType;
 
 public class InitParamService {
 	private static InitParamService instance;

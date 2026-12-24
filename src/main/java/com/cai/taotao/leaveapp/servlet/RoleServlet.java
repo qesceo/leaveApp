@@ -1,4 +1,4 @@
-package edu.hbmy.taotao.servlet;
+package com.cai.taotao.leaveapp.servlet;
 
 import java.io.IOException;
 import java.sql.SQLException;
@@ -10,12 +10,11 @@ import javax.servlet.http.HttpServlet;
 import javax.servlet.http.HttpServletRequest;
 import javax.servlet.http.HttpServletResponse;
 
-import org.omg.CORBA.INTERNAL;
 
-import edu.hbmy.taotao.domain.Menu;
-import edu.hbmy.taotao.domain.Role;
-import edu.hbmy.taotao.service.MenuService;
-import edu.hbmy.taotao.service.RoleService;
+import com.cai.taotao.leaveapp.domain.Menu;
+import com.cai.taotao.leaveapp.domain.Role;
+import com.cai.taotao.leaveapp.service.MenuService;
+import com.cai.taotao.leaveapp.service.RoleService;
 
 /**
  * Servlet implementation class RoleServlet
